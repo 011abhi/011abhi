@@ -115,10 +115,3 @@ flowchart LR
 </table>
 
 <p align="center">Apache Spark · Data Pipelines · Data Analysis · Power BI · Tableau</p>
-
-## 📜 Certifications
-
-- IBM Data Science Badge
-- Power BI Job Simulation (PwC)
-- Accenture Data Analytics Job Simulation (Forage)
-
