@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Abhinav Sreenivas, AI Engineer: LLMs, RAG, Vision-Language Models and FastAPI" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abhinav-sreenivas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abhinav-sreenivas-74872227a)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinavsreenivas06@gmail.com)
 
 </div>
