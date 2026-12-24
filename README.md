@@ -116,14 +116,6 @@ flowchart LR
 
 <p align="center">Apache Spark · Data Pipelines · Data Analysis · Power BI · Tableau</p>
 
-## 💼 Experience
-
-**AI Engineer · Summit Solutions, Kerala** (Mar 2025 – Mar 2026)
-Built document extraction and question-answering systems with FastAPI, VLMs and LLMs.
-
-**Data Science Intern · Luminar Technolab, Kochi** (Jul 2024 – Feb 2025)
-Worked on OCR, schema validation and review screens.
-
 ## 📜 Certifications
 
 - IBM Data Science Badge
