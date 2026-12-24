@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhinav%20Sreenivas&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20RAG&descAlignY=58&animation=fadeIn" width="100%" alt="Abhinav Sreenivas, AI Engineer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=I+turn+messy+documents+into+answers;Building+RAG+and+LLM+applications;Open+to+AI+and+ML+Engineer+roles" alt="What I do" />
+<img src="assets/banner.svg" width="100%" alt="Abhinav Sreenivas, AI Engineer: LLMs, RAG, Vision-Language Models and FastAPI" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abhinav-sreenivas)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinavsreenivas06@gmail.com)
@@ -147,8 +145,3 @@ Vehicle detection on CCTV footage drives signal timing, with 90% traffic density
 - Power BI Job Simulation (PwC)
 - Accenture Data Analytics Job Simulation (Forage)
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="" />
-
-</div>
