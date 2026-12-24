@@ -20,15 +20,15 @@ I'm an AI engineer who builds LLM applications end to end: reading documents, re
 
 ## ⚡ Impact
 
-<img src="assets/impact.svg" width="100%" alt="50 documents structured daily, 95% extraction accuracy, 70% less manual extraction time" />
+<img src="assets/impact-black.svg" width="100%" alt="50 documents structured daily, 95% extraction accuracy, 70% less manual extraction time" />
 
 ## 🚀 Featured projects
 
-<a href="https://github.com/011abhi/RAG-System-for-Medical-Document-Question-Answering"><img src="assets/rag.svg" width="100%" alt="Medical Question Answering: A fully local RAG pipeline tested across 18 configurations. It significantly outperformed the no-retrieval baseline (p = 0.0192)." /></a>
+<a href="https://github.com/011abhi/RAG-System-for-Medical-Document-Question-Answering"><img src="assets/rag-black.svg" width="100%" alt="Medical Question Answering: A fully local RAG pipeline tested across 18 configurations. It significantly outperformed the no-retrieval baseline (p = 0.0192)." /></a>
 
-<img src="assets/interview.svg" width="100%" alt="AI Mock Interview Platform: Analyses emotion and confidence with 85% accuracy, with QR-code certificate verification." />
+<img src="assets/interview-black.svg" width="100%" alt="AI Mock Interview Platform: Analyses emotion and confidence with 85% accuracy, with QR-code certificate verification." />
 
-<img src="assets/traffic.svg" width="100%" alt="Adaptive Traffic Light Control: Vehicle detection on CCTV footage drives signal timing, with 90% traffic density accuracy." />
+<img src="assets/traffic-black.svg" width="100%" alt="Adaptive Traffic Light Control: Vehicle detection on CCTV footage drives signal timing, with 90% traffic density accuracy." />
 
 ## 🧩 What I work on
 
