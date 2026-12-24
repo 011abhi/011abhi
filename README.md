@@ -43,23 +43,65 @@ flowchart LR
 
 ### 🤖 LLM and generative AI
 
-![Large Language Models](https://img.shields.io/badge/Large%20Language%20Models-6E40C9?style=flat-square) ![RAG Pipelines](https://img.shields.io/badge/RAG%20Pipelines-6E40C9?style=flat-square) ![Vision-Language Models](https://img.shields.io/badge/Vision--Language%20Models-6E40C9?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6E40C9?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-6E40C9?style=flat-square) ![Semantic Retrieval](https://img.shields.io/badge/Semantic%20Retrieval-6E40C9?style=flat-square) ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-6E40C9?style=flat-square) ![Pydantic Schema Design](https://img.shields.io/badge/Pydantic%20Schema%20Design-6E40C9?style=flat-square)
+<table align="center">
+<tr>
+<td align="center" width="240"><h2>🧠</h2><b>Large Language Models</b><br><sub>LLM APIs</sub></td>
+<td align="center" width="240"><h2>📚</h2><b>RAG Pipelines</b><br><sub>Semantic retrieval</sub></td>
+<td align="center" width="240"><h2>👁️</h2><b>Vision-Language Models</b><br><sub>Document understanding</sub></td>
+</tr>
+<tr>
+<td align="center" width="240"><h2>✍️</h2><b>Prompt Engineering</b><br><sub>Reliable outputs</sub></td>
+<td align="center" width="240"><h2>🧬</h2><b>Embeddings</b><br><sub>BioBERT, Transformers</sub></td>
+<td align="center" width="240"><h2>✅</h2><b>Schema Design</b><br><sub>Pydantic validation</sub></td>
+</tr>
+</table>
 
-### 🧠 Machine learning
+### 🔥 Machine learning and vision
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-C9510C?style=flat-square) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-C9510C?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-C9510C?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-C9510C?style=flat-square) ![Transformers](https://img.shields.io/badge/Transformers-C9510C?style=flat-square) ![BioBERT](https://img.shields.io/badge/BioBERT-C9510C?style=flat-square) ![YOLO](https://img.shields.io/badge/YOLO-C9510C?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-C9510C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-C9510C?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-C9510C?style=flat-square&logo=scikitlearn&logoColor=white) ![Model Evaluation](https://img.shields.io/badge/Model%20Evaluation-C9510C?style=flat-square) ![Tesseract](https://img.shields.io/badge/Tesseract-C9510C?style=flat-square) ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-C9510C?style=flat-square)
+<table align="center">
+<tr>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" /><br><sub><b>Python</b></sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" /><br><sub><b>PyTorch</b></sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" /><br><sub><b>TensorFlow</b></sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" /><br><sub><b>scikit-learn</b></sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" /><br><sub><b>OpenCV</b></sub></td>
+</tr>
+</table>
 
-### 💻 Languages and web
+<p align="center">Deep Learning · NLP · Computer Vision · YOLO · Model Evaluation · Tesseract · PaddleOCR</p>
 
-![Python](https://img.shields.io/badge/Python-1F6FEB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1F6FEB?style=flat-square) ![C](https://img.shields.io/badge/C-1F6FEB?style=flat-square&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F6FEB?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-1F6FEB?style=flat-square&logo=react&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-1F6FEB?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1F6FEB?style=flat-square&logo=css&logoColor=white)
+### ⚙️ Backend and web
 
-### ⚙️ Backend and engineering
+<table align="center">
+<tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" /><br><sub><b>FastAPI</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" /><br><sub><b>Django</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" /><br><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" /><br><sub><b>Redis</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" /><br><sub><b>Docker</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br><sub><b>Git</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br><sub><b>JavaScript</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /><br><sub><b>React</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" /><br><sub><b>HTML</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" /><br><sub><b>CSS</b></sub></td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" /><br><sub><b>C</b></sub></td>
+</tr>
+</table>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-1A7F37?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-1A7F37?style=flat-square&logo=django&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1A7F37?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1A7F37?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-1A7F37?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-1A7F37?style=flat-square&logo=celery&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1A7F37?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-1A7F37?style=flat-square&logo=git&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-1A7F37?style=flat-square&logo=pytest&logoColor=white) ![Data Structures and Algorithms](https://img.shields.io/badge/Data%20Structures%20and%20Algorithms-1A7F37?style=flat-square)
+<p align="center">SQL · REST APIs · Celery · Pytest · Data Structures and Algorithms</p>
 
 ### ☁️ Cloud and data
 
-![AWS](https://img.shields.io/badge/AWS-0E7490?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-0E7490?style=flat-square) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-0E7490?style=flat-square&logo=apachespark&logoColor=white) ![Data Pipelines](https://img.shields.io/badge/Data%20Pipelines-0E7490?style=flat-square) ![Data Analysis](https://img.shields.io/badge/Data%20Analysis-0E7490?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-0E7490?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-0E7490?style=flat-square)
+<table align="center">
+<tr>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br><sub><b>AWS</b></sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="Azure" /><br><sub><b>Azure</b></sub></td>
+</tr>
+</table>
+
+<p align="center">Apache Spark · Data Pipelines · Data Analysis · Power BI · Tableau</p>
 
 ## 💼 Experience
 
