@@ -24,11 +24,14 @@ I'm an AI engineer who builds LLM applications end to end: reading documents, re
 
 ## 🚀 Featured projects
 
-<a href="https://github.com/011abhi/RAG-System-for-Medical-Document-Question-Answering"><img src="assets/rag-black.svg" width="100%" alt="Medical Question Answering: A fully local RAG pipeline tested across 18 configurations. It significantly outperformed the no-retrieval baseline (p = 0.0192)." /></a>
+<a href="https://github.com/011abhi/RAG-System-for-Medical-Document-Question-Answering"><img src="assets/rag-tall.svg" width="100%" alt="Medical Question Answering: A fully local RAG pipeline tested across 18 configurations. It significantly outperformed the no-retrieval baseline (p = 0.0192)." /></a>
+<br><br>
 
-<img src="assets/interview-black.svg" width="100%" alt="AI Mock Interview Platform: Analyses emotion and confidence with 85% accuracy, with QR-code certificate verification." />
+<img src="assets/interview-tall.svg" width="100%" alt="AI Mock Interview Platform: Analyses emotion and confidence with 85% accuracy, with QR-code certificate verification." />
+<br><br>
 
-<img src="assets/traffic-black.svg" width="100%" alt="Adaptive Traffic Light Control: Vehicle detection on CCTV footage drives signal timing, with 90% traffic density accuracy." />
+<img src="assets/traffic-tall.svg" width="100%" alt="Adaptive Traffic Light Control: Vehicle detection on CCTV footage drives signal timing, with 90% traffic density accuracy." />
+<br><br>
 
 ## 🧩 What I work on
 
