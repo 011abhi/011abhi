@@ -18,6 +18,18 @@ I'm an AI engineer who builds LLM applications end to end: reading documents, re
 | 💼 **Experience** | 1+ year in AI and data roles |
 | 🔎 **Open to** | AI Engineer, ML Engineer and Software Engineer roles |
 
+## ⚡ Impact
+
+<img src="assets/impact.svg" width="100%" alt="50 documents structured daily, 95% extraction accuracy, 70% less manual extraction time" />
+
+## 🚀 Featured projects
+
+<a href="https://github.com/011abhi/RAG-System-for-Medical-Document-Question-Answering"><img src="assets/rag.svg" width="100%" alt="Medical Question Answering: A fully local RAG pipeline tested across 18 configurations. It significantly outperformed the no-retrieval baseline (p = 0.0192)." /></a>
+
+<img src="assets/interview.svg" width="100%" alt="AI Mock Interview Platform: Analyses emotion and confidence with 85% accuracy, with QR-code certificate verification." />
+
+<img src="assets/traffic.svg" width="100%" alt="Adaptive Traffic Light Control: Vehicle detection on CCTV footage drives signal timing, with 90% traffic density accuracy." />
+
 ## 🧩 What I work on
 
 - **Document intelligence:** OCR and Vision-Language Models that turn documents into structured data
@@ -108,36 +120,6 @@ Built document extraction and question-answering systems with FastAPI, VLMs and 
 
 **Data Science Intern · Luminar Technolab, Kochi** (Jul 2024 – Feb 2025)
 Worked on OCR, schema validation and review screens.
-
-## ⚡ Impact
-
-<div align="center">
-
-| 📄 50 | 🎯 95% | ⏱️ 70% |
-|:---:|:---:|:---:|
-| documents structured daily | extraction accuracy | less manual extraction time |
-
-</div>
-
-## 🚀 Featured projects
-
-### 🩺 [RAG for Biomedical Question Answering](https://github.com/011abhi/RAG-System-for-Medical-Document-Question-Answering)
-
-A fully local RAG pipeline tested across 18 configurations. It significantly outperformed the no-retrieval baseline (p = 0.0192).
-
-`BioBERT` `Mistral` `BioMistral` `ChromaDB` `Streamlit`
-
-### 🎤 AI Mock Interview Platform
-
-Analyses emotion and confidence with 85% accuracy, with QR-code certificate verification.
-
-`Deep Learning` `Speech Recognition` `Blockchain`
-
-### 🚦 Adaptive Traffic Light Control
-
-Vehicle detection on CCTV footage drives signal timing, with 90% traffic density accuracy.
-
-`YOLO` `Computer Vision`
 
 ## 📜 Certifications
 
